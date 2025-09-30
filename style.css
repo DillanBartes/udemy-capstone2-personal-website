@@ -1,0 +1,93 @@
+* {
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 800;
+    font-style: normal;
+}
+
+#hero {
+    background-color: Yellow;
+    height: auto;
+}
+
+.flex-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+}
+
+
+.color-palette{
+    width: 150px;
+}
+
+h1 {
+    font-size: 150px;}
+
+h1, h2 {
+    color: white;
+
+}
+
+.profile-photo {
+    width: 150px;
+    border-radius: 10%;
+}
+
+.intro-card {
+    display: flex;
+    justify-content: center;
+    margin: 60px;
+}
+
+p {
+    width: 400px;
+    color: gray;
+    font-size: larger;
+}
+
+
+
+.logo {
+    width: 80px;
+    height: 80px;
+}
+
+.logo-banner {
+    justify-content: center;
+    gap: 40px;
+}
+
+.contact-div {
+    display: flex;
+    justify-content: center;
+    margin: 40px;
+}
+
+button {
+    margin: 20px;
+    width: 300px;
+    height: 50px;
+}
+
+h6 {
+    color: gray;
+    margin-top: 30px;
+}
+
+@media screen and (min-width: 1081px) {
+    h1, h2 {
+        padding-left: 150px;
+    }
+}
+
+@media screen and (max-width: 1080px) {
+    .hero-container {
+        display: flex;
+        flex-direction: column;
+        align-content: center;
+    }
+}
